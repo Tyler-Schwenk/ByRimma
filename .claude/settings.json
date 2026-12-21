@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git pull:*)",
+      "Bash(git fetch:*)",
+      "Bash(git push)",
+      "Bash(git push origin main)",
+      "Bash(git stash:*)",
+      "Bash(git restore:*)",
+      "Bash(git mv:*)",
+      "Bash(git rm:*)",
+      "Bash(gh auth:*)",
+      "Bash(gh repo:*)",
+      "Bash(python -m http.server:*)",
+      "Bash(npx --yes serve:*)",
+      "Bash(npx --yes sharp-cli:*)"
+    ],
+    "deny": [
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)"
+    ]
+  }
+}
